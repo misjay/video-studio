@@ -1,0 +1,8 @@
+{
+  "name": "video-studio",
+  "version": "1.0.0",
+  "description": "Professional video editing on your own computer: 95 skills. video-director watches your footage and picks the edit; video-studio-core cuts, grades, captions, mixes and delivers; genre and style skills set the structure and look.",
+  "author": { "name": "misjay" },
+  "license": "MIT",
+  "keywords": ["video", "editing", "reels", "youtube", "captions", "ffmpeg"]
+}

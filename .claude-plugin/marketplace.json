@@ -1,0 +1,14 @@
+{
+  "name": "video-studio",
+  "owner": { "name": "misjay" },
+  "metadata": { "description": "Video Studio editing skills for Claude" },
+  "plugins": [
+    {
+      "name": "video-studio",
+      "source": "./",
+      "description": "Professional video editing on your own computer: 95 skills led by video-director and video-studio-core.",
+      "version": "1.0.0",
+      "license": "MIT"
+    }
+  ]
+}
